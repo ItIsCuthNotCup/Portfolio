@@ -2,8 +2,8 @@
   "days_tracked": 27,
   "videos_per_pull": 50,
   "region": "US",
-  "last_refresh": "2026-12-15T08:12:16+00:00",
-  "last_refresh_human": "Dec 15, 2026 \u00b7 08:12 UTC",
+  "last_refresh": "2026-12-16T04:54:59+00:00",
+  "last_refresh_human": "Dec 16, 2026 \u00b7 04:54 UTC",
   "api_quota_per_day": 10,
   "api_quota_limit": 10000,
   "source": "YouTube Data API v3 \u00b7 /videos.list \u00b7 chart=mostPopular"
